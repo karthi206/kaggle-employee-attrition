@@ -62,3 +62,4 @@ The final blend is about half CatBoost on categories and half the earlier blend.
 ## Tools
 
 Python, pandas, NumPy, scikit-learn, LightGBM, CatBoost, XGBoost
+![CV progress](progress.png)
