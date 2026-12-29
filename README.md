@@ -1,5 +1,6 @@
 # Predicting Employee Attrition (Kaggle Playground S6E12)
 
+![CV progress](progress.png)
 Predicting the probability that an employee leaves, using [Kaggle Playground Series S6E12](https://www.kaggle.com/competitions/playground-series-s6e12).
 
 **Best result: 0.83805 public ROC AUC (CV 0.83667)**
@@ -62,4 +63,4 @@ The final blend is about half CatBoost on categories and half the earlier blend.
 ## Tools
 
 Python, pandas, NumPy, scikit-learn, LightGBM, CatBoost, XGBoost
-![CV progress](progress.png)
+
